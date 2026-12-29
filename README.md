@@ -1,25 +1,14 @@
 # RunTheRepo Benchmarks
 
-> **Don't trust the README. Run the repo.**
+**Don't trust the README. Run the repo.**
 
-**RunTheRepo** independently installs, executes, and benchmarks trending GitHub repositories inside isolated, reproducible Docker sandboxes—head-to-head against established production baselines on identical hardware and identical input suites.
+Public, reproducible isolated-sandbox benchmark artifacts for trending GitHub repositories vs. real production baselines.
 
-## Principles
-- **Evidence-only**: Every published latency, throughput, memory, and install metric is backed by raw container telemetry (`cgroup v2`), raw logs, and a pinned `commit_sha`.
-- **Same hardware, same baseline**: No isolated hype numbers. Every passing candidate runs side-by-side against a recognized baseline in its track.
-- **Reproducible by default**: Every benchmark ships a sanitized `repro_bundle/` with pinned commit SHAs, golden synthetic inputs, and one-command Docker scripts.
-- **100% editorial independence**: Zero paid project placements. Compute infrastructure sponsors are clearly labeled as neutral **Compute Sponsors** with zero influence over benchmark selection or results.
+- **X (Daily Benchmarks):** https://x.com/RunTheRepo
+- **Free Weekly Newsletter:** https://runtherepo.beehiiv.com
+- **Compute Sponsor Inquiries:** DM `@RunTheRepo` on X
 
-## Initial Benchmark Tracks
-1. **AI Agent / MCP / Coding CLI**
-2. **Open-Source Inference Tooling & LLM Gateways**
-3. **Developer CLI & Document Parsing / Retrieval Tools**
-
-## Structure
-Each benchmark run lives under `benchmarks/<YYYY-MM-DD>/<owner>__<repo>/` with:
-- `result.json` — structured raw & aggregated metrics (`P50`, `P95`, `memory.peak`, install time, failure class)
-- `repro/` — sanitized `Dockerfile` / `run.sh` and golden dataset inputs
-- `report.md` — concise findings and failure notes
-
----
-*Compute Sponsor: Open (Launch Slot) — Interested in sponsoring benchmark compute? DM @RunTheRepo on X.*
+## Methodology
+- Every benchmark runs inside an unprivileged, read-only, resource-capped Docker sandbox (`4 CPU`, `8 GiB RAM`, `--network=none` during measurement).
+- Metrics are collected directly from Linux cgroup v2 counters (`memory.peak`, `cpu.stat`) across `1 warmup + N >= 5` iterations against a real baseline on identical hardware and inputs.
+- 100% editorial independence: we never accept paid reviews or sponsored verdicts. Compute sponsors fund hardware only.
