@@ -1,0 +1,32 @@
+{
+  "base_image": "python:3.11-slim",
+  "install_cmds": [
+    [
+      "pip",
+      "install",
+      "--target",
+      "/workspace/deps",
+      "PyMuPDF==1.25.5"
+    ]
+  ],
+  "bench_cmd": [
+    "python",
+    "/runner.py",
+    "baseline",
+    "{input_dir}",
+    "{output_file}"
+  ],
+  "smoke_cmd": [
+    "python",
+    "-V"
+  ],
+  "agent": false,
+  "check": {
+    "format": "pdf",
+    "min_pass_rate": 0.5
+  },
+  "replay": {
+    "exec_deps": true,
+    "input_file": "report.pdf"
+  }
+}

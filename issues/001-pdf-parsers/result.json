@@ -1,0 +1,257 @@
+{
+  "issue_number": 1,
+  "sources": [
+    {
+      "schema_version": "1.0",
+      "run_id": "d380250eb48d4e609314e8a3244afaa8",
+      "repo": "opendatalab/MinerU",
+      "commit_sha": "61a9969cc6090da503be4c00dd91b761ae31cad3",
+      "suite": "doc_parse",
+      "exec_status": "COMPLETED",
+      "baseline_name": "PyMuPDF==1.25.5",
+      "hardware_spec": "Intel(R) Xeon(R) CPU E5-2670 v3 @ 2.30GHz | 4 CPUs / 8 GiB | Linux",
+      "input_sha256": "0298f529c8cae8c8ce6299bf63e522023eb25f7a1f494ce3ec818a2919da5cf5",
+      "input_meta": {
+        "n_pages": 12
+      },
+      "variant": "mineru",
+      "n_runs": 5,
+      "candidate_metrics": {
+        "cold_start_ms": 17842.627283,
+        "p50_ms": 19190.299285,
+        "p95_ms": 22626.639967,
+        "peak_rss_mb": 313.745408,
+        "cpu_ms": 118801.583,
+        "throughput": 0.05203291441975582
+      },
+      "baseline_metrics": {
+        "cold_start_ms": 233.734837,
+        "p50_ms": 221.751886,
+        "p95_ms": 353.766581,
+        "peak_rss_mb": 35.647488,
+        "cpu_ms": 1603.931,
+        "throughput": 4.04135653017127
+      },
+      "candidate_quality": {
+        "pass_rate": 0.946911196911197,
+        "checks_passed": 981,
+        "checks_total": 1036,
+        "dimensions": {
+          "recall": [
+            675,
+            718
+          ],
+          "order": [
+            56,
+            68
+          ],
+          "table": [
+            250,
+            250
+          ]
+        },
+        "breakdown": {
+          "column": [
+            28,
+            34
+          ],
+          "interleaved": [
+            28,
+            34
+          ]
+        }
+      },
+      "baseline_quality": {
+        "pass_rate": 0.9671814671814671,
+        "checks_passed": 1002,
+        "checks_total": 1036,
+        "dimensions": {
+          "recall": [
+            718,
+            718
+          ],
+          "order": [
+            34,
+            68
+          ],
+          "table": [
+            250,
+            250
+          ]
+        },
+        "breakdown": {
+          "column": [
+            34,
+            34
+          ],
+          "interleaved": [
+            0,
+            34
+          ]
+        }
+      },
+      "rounding_policy": "nearest tenth within 0.5%, otherwise full precision",
+      "allowed_derived_ratios": {},
+      "llm_usage": {
+        "spent_usd": 0.0,
+        "reserved_usd": 0.0,
+        "disputed_usd": 0.0,
+        "baseline": {
+          "spent_usd": 0.0,
+          "reserved_usd": 0.0,
+          "disputed_usd": 0.0
+        }
+      },
+      "raw_log_paths": [
+        "baseline.log",
+        "bench.log",
+        "install.log",
+        "smoke.log"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "run_id": "2b42ca782d9a48ec928f527ad1f2c0ee",
+      "repo": "microsoft/markitdown",
+      "commit_sha": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+      "suite": "doc_parse",
+      "exec_status": "COMPLETED",
+      "baseline_name": "PyMuPDF==1.25.5",
+      "hardware_spec": "Intel(R) Xeon(R) CPU E5-2670 v3 @ 2.30GHz | 4 CPUs / 8 GiB | Linux",
+      "input_sha256": "0298f529c8cae8c8ce6299bf63e522023eb25f7a1f494ce3ec818a2919da5cf5",
+      "input_meta": {
+        "n_pages": 12
+      },
+      "variant": "markitdown",
+      "n_runs": 5,
+      "candidate_metrics": {
+        "cold_start_ms": 4856.545511,
+        "p50_ms": 5284.409977,
+        "p95_ms": 5529.292819,
+        "peak_rss_mb": 83.550208,
+        "cpu_ms": 46601.532,
+        "throughput": 0.19641687367504854
+      },
+      "baseline_metrics": {
+        "cold_start_ms": 265.245664,
+        "p50_ms": 316.334036,
+        "p95_ms": 325.261493,
+        "peak_rss_mb": 35.647488,
+        "cpu_ms": 1844.816,
+        "throughput": 3.471418504463683
+      },
+      "candidate_quality": {
+        "pass_rate": 0.9382239382239382,
+        "checks_passed": 972,
+        "checks_total": 1036,
+        "dimensions": {
+          "recall": [
+            718,
+            718
+          ],
+          "order": [
+            4,
+            68
+          ],
+          "table": [
+            250,
+            250
+          ]
+        },
+        "breakdown": {
+          "column": [
+            2,
+            34
+          ],
+          "interleaved": [
+            2,
+            34
+          ]
+        }
+      },
+      "baseline_quality": {
+        "pass_rate": 0.9671814671814671,
+        "checks_passed": 1002,
+        "checks_total": 1036,
+        "dimensions": {
+          "recall": [
+            718,
+            718
+          ],
+          "order": [
+            34,
+            68
+          ],
+          "table": [
+            250,
+            250
+          ]
+        },
+        "breakdown": {
+          "column": [
+            34,
+            34
+          ],
+          "interleaved": [
+            0,
+            34
+          ]
+        }
+      },
+      "rounding_policy": "nearest tenth within 0.5%, otherwise full precision",
+      "allowed_derived_ratios": {},
+      "llm_usage": {
+        "spent_usd": 0.0,
+        "reserved_usd": 0.0,
+        "disputed_usd": 0.0,
+        "baseline": {
+          "spent_usd": 0.0,
+          "reserved_usd": 0.0,
+          "disputed_usd": 0.0
+        }
+      },
+      "raw_log_paths": [
+        "baseline.log",
+        "bench.log",
+        "install.log",
+        "smoke.log"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "run_id": "a5a7b1c1ad1c4a1b8d610d799041d21e",
+      "repo": "microsoft/markitdown",
+      "commit_sha": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+      "suite": "doc_parse",
+      "exec_status": "SMOKE_FAILED",
+      "baseline_name": "PyMuPDF==1.25.5",
+      "hardware_spec": "Intel(R) Xeon(R) CPU E5-2670 v3 @ 2.30GHz | 4 CPUs / 8 GiB | Linux",
+      "input_sha256": "0298f529c8cae8c8ce6299bf63e522023eb25f7a1f494ce3ec818a2919da5cf5",
+      "input_meta": {
+        "n_pages": 12
+      },
+      "variant": "default",
+      "n_runs": 5,
+      "candidate_metrics": null,
+      "baseline_metrics": null,
+      "candidate_quality": null,
+      "baseline_quality": null,
+      "rounding_policy": "nearest tenth within 0.5%, otherwise full precision",
+      "allowed_derived_ratios": {},
+      "llm_usage": {
+        "spent_usd": 0.0,
+        "reserved_usd": 0.0,
+        "disputed_usd": 0.0,
+        "baseline": {
+          "spent_usd": 0.0,
+          "reserved_usd": 0.0,
+          "disputed_usd": 0.0
+        }
+      },
+      "raw_log_paths": [
+        "install.log",
+        "smoke.log"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "base_image": "python:3.11-slim",
+  "install_cmds": [
+    [
+      "pip",
+      "install",
+      "--target",
+      "/workspace/deps",
+      "./packages/markitdown[pdf]",
+      "--no-cache-dir",
+      "--no-compile",
+      "--timeout=15",
+      "--retries=1"
+    ]
+  ],
+  "bench_cmd": [
+    "python",
+    "/runner.py",
+    "markitdown",
+    "{input_dir}",
+    "{output_file}"
+  ],
+  "smoke_cmd": [
+    "python",
+    "/runner.py",
+    "markitdown",
+    "{input_dir}",
+    "{output_file}"
+  ],
+  "agent": false,
+  "check": {
+    "format": "pdf",
+    "min_pass_rate": 0.5
+  },
+  "replay": {
+    "exec_deps": true,
+    "input_file": "report.pdf"
+  }
+}
